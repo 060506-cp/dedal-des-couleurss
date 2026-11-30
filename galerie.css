@@ -463,3 +463,67 @@ a {
   height: 100%;
   object-fit: contain;
 }
+
+/* PAGE INSCRIPTION */
+
+.inscription-page {
+    background: var(--sky);
+    padding: 50px 20px;
+    text-align: center;
+    color: var(--plum);
+}
+
+.inscription-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: var(--paper);
+    border: 2px solid var(--plum);
+    border-radius: 15px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.inscription-form label {
+    font-weight: bold;
+}
+
+.inscription-form input:not([type="checkbox"]),
+.inscription-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--plum);
+    border-radius: 5px;
+    background: white;
+    font-size: 15px;
+}
+
+.inscription-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.inscription-checkbox input {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.inscription-form .button {
+    margin-top: 15px;
+    width: 100%;
+}
+
+.inscription-form :focus-visible {
+    outline: 3px solid var(--plum);
+    outline-offset: 3px;
+}
+
+#confirmation {
+    text-align: center;
+    font-weight: bold;
+}

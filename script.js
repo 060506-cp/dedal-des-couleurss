@@ -18,3 +18,17 @@ if (menuToggle && mainNav) {
     });
   });
 }
+
+const formulaire = document.getElementById('inscription-form');
+const confirmation = document.getElementById('confirmation');
+
+if (formulaire && confirmation) {
+    formulaire.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        confirmation.textContent =
+            "Merci ! Votre formulaire a bien été validé. Aucune donnée n'a été enregistrée.";
+
+        formulaire.reset();
+    });
+}
